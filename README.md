@@ -9,6 +9,8 @@ Please visit the Curiosity Workshop Discord https://discord.gg/gzXetjEST4 and th
 
 3D Design also available at Printables: https://www.printables.com/de/model/199536-flight-simulator-g1000-nxi
 
+An alternative housing that is held by screws instead of glue, with a full parts list, is in [design/Screwed housing](design/Screwed%20housing/README.md).
+
 PCBs to build the solution are currently out of stock. Order details are given in the building instructions. In case of trouble you may contact me via g1000nxi@outlook.de
 
 3D design files are (c) by DKF and mrusk, licensed under a
